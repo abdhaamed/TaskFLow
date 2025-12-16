@@ -1,0 +1,124 @@
+/* MODAL TASK */
+.task-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.task-modal-content {
+    background: #fff;
+    width: 450px;
+    max-width: 90%;
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity:0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+.task-modal-content h2 {
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.task-modal-content label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.task-modal-content input,
+.task-modal-content textarea,
+.task-modal-content select {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+    background-color: #f9fafb;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.task-modal-content input:focus,
+.task-modal-content textarea:focus,
+.task-modal-content select:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 0 2px rgba(16,185,129,0.2);
+}
+
+.task-modal-content textarea {
+    resize: vertical;
+    min-height: 70px;
+}
+
+.task-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.task-modal-actions .add-board-btn {
+    background-color: #10b981;
+    color: #fff;
+    padding: 10px 20px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task-modal-actions .add-board-btn:hover {
+    background-color: #059669;
+}
+
+.task-modal-actions .cancel-btn {
+    background-color: #f3f4f6;
+    color: #374151;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task-modal-actions .cancel-btn:hover {
+    background-color: #e5e7eb;
+}
+
+/* BUTTON EDIT TASK */
+.task-edit-btn {
+    margin-top: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background-color: #3b82f6;
+    color: #fff;
+    transition: background-color 0.2s;
+}
+.task-edit-btn:hover {
+    background-color: #2563eb;
+}
